@@ -3,6 +3,9 @@
 This script launches a robosuite environment using the
 `basic_joint_gripper` composite controller config, then jogs joint commands
 sequentially to verify the controller is active.
+
+(dexmimic) rc_kfs@rc:~/BiArmDexHands$ python scripts/robosuite_joint_position_demo.py --env Lift --robots PandaDexRH --controller basic_joint_gripper --render --status_after_seconds 2.0
+
 """
 
 import argparse

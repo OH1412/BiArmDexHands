@@ -1,38 +1,162 @@
-# Byte-compiled / optimized / DLL files
+# Python bytecode
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtual environment
-venv/
-.env
-.venv/
+# C extensions
+*.so
 
-# Jupyter Notebook checkpoints
+# Environments
+.env
+.venv
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+.Python
+.python-version
+
+# Packaging / build
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Testing / coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Logs / runtime
+*.log
+logs/
+outputs/
+celerybeat-schedule
+MUJOCO_LOG.TXT
+mjkey.txt
+.mujocomanip_temp_model.xml
+
+# Notebooks
 .ipynb_checkpoints/
 
-# IDE/editor files
+# IDE / editor
 .vscode/
 .idea/
+.spyderproject
+.spyproject
+.ropeproject
+.dir-locals.el
+.ccls-cache/
+imgui.ini
 *.swp
 *~
 
-# Logs and outputs
-logs/
-outputs/
-*.log
+# OS files
+.DS_Store
+Thumbs.db
+__MACOSX
 
-# Datasets and training artifacts
+# Data and datasets
 data/
 datasets/
 
-# Python package build files
-build/
-dist/
-.eggs/
-*.egg-info/
-*.egg
+# Media and model artifacts
+*.jpg
 
-# OS-specific
-.DS_Store
-Thumbs.db
+# HuggingFace cache
+datasets/.cache/huggingface/
+AnyTeleop/thirdparty/WiLoR-mini/wilor_mini/.cache/huggingface/
+
+# AnyTeleop
+AnyTeleop/build/
+AnyTeleop/log/
+AnyTeleop/videos/
+AnyTeleop/temp/
+AnyTeleop/example/
+AnyTeleop/WiLoR/
+AnyTeleop/assets/build/
+AnyTeleop/assets/robots/shadow_hand/meshes/visual/original_dae/
+AnyTeleop/assets/figures/
+AnyTeleop/assets/robots/hands/inspire_hand/inspire_hand_opencad/
+AnyTeleop/assets/robots/arms/rm75/opencad/
+AnyTeleop/manitask/task/
+AnyTeleop/manitask/data/
+AnyTeleop/manitask/panda_pick_cube_sapien.py
+AnyTeleop/manitask/test.py
+
+# WiLoR-mini (thirdparty)
+AnyTeleop/thirdparty/WiLoR-mini/pretrained_models/
+AnyTeleop/thirdparty/WiLoR-mini/dataset/
+AnyTeleop/thirdparty/WiLoR-mini/output/
+AnyTeleop/thirdparty/WiLoR-mini/results/
+AnyTeleop/thirdparty/WiLoR-mini/build/
+AnyTeleop/thirdparty/WiLoR-mini/dist/
+AnyTeleop/thirdparty/WiLoR-mini/scripts/
+AnyTeleop/thirdparty/WiLoR-mini/demo/
+AnyTeleop/thirdparty/WiLoR-mini/example/
+AnyTeleop/thirdparty/WiLoR-mini/main/vis
+AnyTeleop/thirdparty/WiLoR-mini/main/vis*
+AnyTeleop/thirdparty/WiLoR-mini/tool/AGORA/vis*
+AnyTeleop/thirdparty/WiLoR-mini/tool/SHAPY/vis*
+AnyTeleop/thirdparty/WiLoR-mini/common/utils/human_model_files
+AnyTeleop/thirdparty/WiLoR-mini/data/SHAPY/mesh-mesh-intersection/build/
+AnyTeleop/thirdparty/WiLoR-mini/data/SHAPY/mesh-mesh-intersection/mesh_mesh_intersect_cuda.cpython-38-x86_64-linux-gnu.so
+AnyTeleop/thirdparty/WiLoR-mini/onnx_models/
+AnyTeleop/thirdparty/WiLoR-mini/*.npy
+AnyTeleop/thirdparty/WiLoR-mini/*.tar
+AnyTeleop/thirdparty/WiLoR-mini/*.pth
+AnyTeleop/thirdparty/WiLoR-mini/*.mp4
+
+# robosuite
+robosuite/docs/_build/
+robosuite/models/assets/demonstrations_private
+robosuite_usd/
+!robosuite/controllers/config/default/parts
+!robosuite/controllers/parts
+!robosuite/models/assets/robots/**/wheels/
+robosuite/tests/output/
+
+# robomimic
+robomimic/docs/_build/
+robomimic/tests/assets/test.hdf5
+robomimic/tests/output/
+robomimic/datasets/
+robomimic/*.mp4
+robomimic/*.pth
+
+# dexmimicgen
+dexmimicgen/datasets/
+datasets/train_results/
+datasets/training_results/
+datasets/train_configs/
+
+# apriltag
+apriltag/build/
+apriltag/example/opencv_demo
+apriltag/example/apriltag_demo
+apriltag/*.a
+apriltag/*.o

@@ -1,6 +1,13 @@
 """Workspace root wrapper for robosuite human-demonstration collection.
 
 Use this from the repo root so you don't need to call the internal robosuite path.
+
+cd /home/rc_kfs/BiArmDexHands
+python scripts/collect_human_demonstrations.py \
+  --environment TwoArmThreadingDexHands \
+  --controller /home/rc_kfs/BiArmDexHands/robosuite/robosuite/controllers/config/default/composite/basic_direct_gripper_pos_dual.json \
+  --device anyteleop
+
 """
 
 import os
